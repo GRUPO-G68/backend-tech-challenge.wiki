@@ -1,0 +1,1 @@
+O event storm pode ser acessado no Miro através [deste link](https://miro.com/app/board/uXjVMhBzg-k=/)
