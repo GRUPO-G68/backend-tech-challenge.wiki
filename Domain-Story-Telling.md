@@ -36,6 +36,7 @@ O cliente revisa as informações e ao confirmar, solicita a informação de pag
 O cliente realiza o pagamento do pedido. 
 
 O Gateway confirma o pagamento para o sistema que por sua vez, altera o status do pedido para “Recebido” e envia o mesmo para a cozinha.
+
 ![Storm_pedido_e_pagamento drawio](https://github.com/GRUPO-G68/backend-tech-challenge/assets/7833418/caba5b95-72e9-4de2-aa9c-a78dd754af33)
 
 ## Preparação e Entrega do Pedido
@@ -49,4 +50,5 @@ Quando o pedido é terminado pela cozinha, a mesma disponibiliza esse para retir
 O sistema apresenta na tela externa o pedido como pronto, para que o cliente possa ir buscar o pedido.
 
 O cliente se dirige até o balcão, onde a atendente retira o pedido do balcão da cozinha e entrega  o mesmo. Feito isso o atendente altera o status do pedido para Finalizado no sistema.
+
 ![Storm_preparacao_entrega](https://github.com/GRUPO-G68/backend-tech-challenge/assets/7833418/0b9d5d1a-fc73-4141-9f66-a785691cec65)
