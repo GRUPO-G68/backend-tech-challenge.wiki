@@ -16,6 +16,8 @@ O pedido é servido com o papelzinho do pedido na bandeja, esse papel é o contr
 
 Quando o cliente vai embora, ele leva esses papéis no caixa e paga. Não tem pagamento na mesa.
 
+![Preparação e Entrega do Pedido  (AS-IS)](https://github.com/GRUPO-G68/backend-tech-challenge/assets/7833418/f1cfe484-7e7e-4d87-9703-d8d60e5c8899)
+
 # Dominio Digitalizado (To be)
 
 ## Pedido e Pagamento
