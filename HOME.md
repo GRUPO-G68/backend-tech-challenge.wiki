@@ -1,16 +1,16 @@
 ### INTEGRANTES DO GRUPO 68
 
-Camila de Paula Bentes Pessôa</br>
+Camila de Paula Bentes Pessôa
 camilabentespessoa@gmail.com
 
-Renan dos santos pedrosa</br>
+Renan dos santos pedrosa
 renandspedrosa@gmail.com
 
-Edmir Lôbo de Souza Júnior</br>
+Edmir Lôbo de Souza Júnior
 ejuniorls@outlook.com
 
-michelle neves de azevedo</br>
+michelle neves de azevedo
 micneaz@gmail.com
 
-Estêvão Santiago Vieira de Moraes Costa</br>
+Estêvão Santiago Vieira de Moraes Costa
 esantiagovieira@gmail.com
